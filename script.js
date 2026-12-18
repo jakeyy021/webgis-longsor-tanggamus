@@ -4,7 +4,7 @@
 // ==========================================
 
 const geoserverURL =
-    'http://localhost:8080/geoserver/longsor/wms';
+    'https://airports-media-intranet-butter.trycloudflare.com/geoserver/longsor/wms';
 
 
 // ==========================================
@@ -187,7 +187,7 @@ map.on('mousemove', function (event) {
  // ========================================
 
 const geoserverWMS =
-    'http://localhost:8080/geoserver/longsor/wms';
+    'https://airports-media-intranet-butter.trycloudflare.com/geoserver/longsor/wms';
 
 // Urutan prioritas identifikasi:
 // Permukiman -> Jalan -> Batas Kabupaten
@@ -379,7 +379,7 @@ content += '</div>';
  // ==========================================
 
 const wfsURL =
-    'http://localhost:8080/geoserver/longsor/ows';
+    'https://airports-media-intranet-butter.trycloudflare.com/geoserver/longsor/ows';
 
 // Daftar layer vektor yang dapat diunduh.
 const downloadLayers = [
@@ -535,7 +535,7 @@ downloadLayers.forEach(layer => {
  // ==========================================
 
 const wcsURL =
-    'http://localhost:8080/geoserver/longsor/wcs';
+    'https://airports-media-intranet-butter.trycloudflare.com/geoserver/longsor/wcs';
 
 const rasterDownloadLayers = [
     {
