@@ -1,0 +1,148 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>WebGIS Kerentanan Longsor Kabupaten Tanggamus</title>
+
+    <!-- Leaflet CSS -->
+    <link
+        rel="stylesheet"
+        href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+    >
+
+    <!-- CSS WebGIS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header class="header">
+        <div class="header-content">
+            <div class="header-icon">🗺️</div>
+            <div>
+                <h1>WEBGIS KERENTANAN LONGSOR</h1>
+                <p>Kabupaten Tanggamus, Provinsi Lampung</p>
+            </div>
+        </div>
+    </header>
+
+    <!-- KONTEN UTAMA -->
+    <main class="main-container">
+
+        <!-- SIDEBAR -->
+        <aside class="sidebar">
+
+            <section class="info-section">
+                <h2>Informasi Peta</h2>
+                <p>
+                    WebGIS ini menyajikan informasi spasial
+                    mengenai tingkat kerentanan longsor di
+                    Kabupaten Tanggamus, Provinsi Lampung.
+                </p>
+            </section>
+
+            <section class="legend-section">
+                <h2>Legenda Kerentanan Longsor</h2>
+
+                <div class="legend-item">
+                    <span class="color-box" style="background:#1A9850"></span>
+                    <span>Sangat Rendah (0)</span>
+                </div>
+
+                <div class="legend-item">
+                    <span class="color-box" style="background:#91CF60"></span>
+                    <span>Rendah (0,25)</span>
+                </div>
+
+                <div class="legend-item">
+                    <span class="color-box" style="background:#FFFFBF"></span>
+                    <span>Menengah (0,5)</span>
+                </div>
+
+                <div class="legend-item">
+                    <span class="color-box" style="background:#FC8D59"></span>
+                    <span>Tinggi (0,75)</span>
+                </div>
+
+                <div class="legend-item">
+                    <span class="color-box" style="background:#D73027"></span>
+                    <span>Sangat Tinggi (1)</span>
+                </div>
+            </section>
+
+            <section class="legend-section">
+                <h2>Legenda Kemiringan Lereng</h2>
+
+                <div class="legend-item">
+                    <span class="color-box" style="background:#1A9850"></span>
+                    <span>0°</span>
+                </div>
+
+                <div class="legend-item">
+                    <span class="color-box" style="background:#91CF60"></span>
+                    <span>2°</span>
+                </div>
+
+                <div class="legend-item">
+                    <span class="color-box" style="background:#FFFFBF"></span>
+                    <span>7°</span>
+                </div>
+
+                <div class="legend-item">
+                    <span class="color-box" style="background:#FC8D59"></span>
+                    <span>15°</span>
+                </div>
+
+                <div class="legend-item">
+                    <span class="color-box" style="background:#D73027"></span>
+                    <span>30°</span>
+                </div>
+
+                <div class="legend-item">
+                    <span class="color-box" style="background:#762A83"></span>
+                    <span>70°–78,836°</span>
+                </div>
+            </section>
+
+            <section class="info-section">
+                <h2>Petunjuk Penggunaan</h2>
+                <p>
+                    Gunakan kontrol layer di bagian kanan atas
+                    peta untuk mengaktifkan atau menonaktifkan
+                    informasi keruangan.
+                </p>
+                <p>
+                    Gunakan tombol + dan − untuk memperbesar
+                    atau memperkecil tampilan peta.
+                </p>
+            </section>
+
+        </aside>
+
+        <!-- PETA -->
+        <section class="map-section">
+            <div id="map"></div>
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <p>
+            WebGIS Kerentanan Longsor Kabupaten Tanggamus
+            | Sumber data: Pengolahan data spasial
+        </p>
+    </footer>
+
+    <!-- Leaflet JavaScript -->
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+
+    <!-- JavaScript WebGIS -->
+    <script src="script.js"></script>
+
+</body>
+</html>
