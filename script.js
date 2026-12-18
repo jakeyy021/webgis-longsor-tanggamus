@@ -4,7 +4,7 @@
 // ==========================================
 
 const geoserverURL =
-    'https://airports-media-intranet-butter.trycloudflare.com/geoserver/longsor/wms';
+    'https://clark-thereof-printing-copyrights.trycloudflare.comm/geoserver/longsor/wms';
 
 
 // ==========================================
